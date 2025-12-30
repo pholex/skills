@@ -1,0 +1,24 @@
+{
+  "name": "nexusdeep-agent-skills",
+  "owner": {
+    "name": "Fenghuang",
+    "email": "pholex@gmail.com"
+  },
+  "metadata": {
+    "description": "User defined skills collection",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "user-skills",
+      "description": "User defined skills including proxy management and other utilities",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/hello-world",
+        "./skills/speedtest",
+        "./skills/shell-proxy"
+      ]
+    }
+  ]
+}

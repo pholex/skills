@@ -1,0 +1,13 @@
+# Claude Code 本地配置
+.claude/
+
+# 打包生成的 skill 文件
+*.skill
+
+# macOS
+.DS_Store
+
+# 编辑器
+*.swp
+*.swo
+*~
